@@ -127,8 +127,8 @@ def write_entry(pub,f):
             f.write(", %s" % pub['volume'])
             if 'number' in pub.keys():
                 f.write("(%s)" % pub['number'])
-                if 'pages' in pub.keys():
-                    f.write(":%s" % pub['pages'].replace('&ndash;','-'))
+            if 'pages' in pub.keys():
+                f.write(":%s" % pub['pages'].replace('&ndash;','-'))
     if 'annote' in pub.keys():
         f.write(" %s" % pub['annote'])
     if 'school' in pub.keys():
